@@ -1,0 +1,115 @@
+# ==============================
+# Naruto Plugin — Configuration
+# ==============================
+
+# --- Hệ thống Chakra ---
+chakra:
+  max: 10000000000          # 10 tỷ (10B)
+  regen-per-second: 100000000000000000  # 100M/s = 1%/s
+
+# --- Chi phí Chakra ---
+costs:
+  dojutsu-per-second: 50000000   # 0.5% = 50M/s khi bật dojutsu
+  goukakyuu: 500000000           # 5% = 500M
+  housenka: 500000000
+  suiryuudan: 500000000
+  phongnhan: 500000000
+  tuongdat: 500000000
+  chidori: 800000000             # 8% = 800M
+  shinra: 1000000000             # 10% = 1B
+  amaterasu: 1500000000          # 15% = 1.5B
+  susanoo: 2000000000            # 20% = 2B
+  kirin: 2500000000              # 25% = 2.5B
+  meteor: 3000000000             # 30% = 3B
+  chibaku: 3000000000            # 30% = 3B
+  kurama: 5000000000             # 50% = 5B
+  baryon: 8000000000             # 80% = 8B
+  izanagi: 500000000             # 5% = 500M
+  izanami: 500000000             # 5% = 500M
+  hiraishin: 100000000           # 1% = 100M
+  nightguy: 1000000000           # 10% = 1B
+  limbo: 800000000               # 8% = 800M
+  truthballs: 500000000          # 5% = 500M
+  sandcoffin: 800000000          # 8% = 800M
+  kotoamatsukami: 1000000000     # 10% = 1B
+  gamabunta: 2000000000          # 20% = 2B
+  gedomazo: 3000000000           # 30% = 3B
+
+# --- Thời lượng (giây) ---
+durations:
+  kurama: 120
+  baryon: 60
+  susanoo: 60
+  tuongdat: 20
+
+# --- Buff tộc ---
+clans:
+  uchiha-damage-bonus: 0.3       # +30% sát thương jutsu
+  uzumaki-chakra-bonus: 0.3      # +30% chakra tối đa
+  hyuga-attack-speed: 0.25       # +25% tốc độ đánh
+  senju-max-health: 0.2          # +20% máu tối đa
+  nara-regen-bonus: 0.2          # +20% tốc độ hồi chakra
+  akimichi-knockback-resist: 0.5 # +50% kháng knockback
+  akimichi-melee-bonus: 0.15     # +15% sát thương cận chiến
+  yamanaka-range-bonus: 0.5      # +50% tầm quét Byakugan
+  sabaku-damage-reduction: 0.2   # Giảm 20% sát thương nhận vào
+
+# --- Dojutsu ---
+dojutsu:
+  sharingan-dodge-chance: 0.2    # 20% né đòn
+  byakugan-range: 40             # Bán kính quét (block)
+  look-detection-interval: 5     # tick
+  genjutsu-stare-ticks: 60       # 3 giây (60 tick)
+  genjutsu-duration: 100         # 5 giây (100 tick)
+
+# --- Jutsu ---
+jutsu:
+  goukakyuu-damage: 25.0
+  housenka-count: 6
+  housenka-damage: 10.0
+  chidori-damage: 40.0
+  chidori-speed: 2.0
+  kirin-damage: 80.0
+  kirin-radius: 10
+  suiryuudan-damage: 20.0
+  phongnhan-damage: 15.0
+  phongnhan-range: 30
+  tuongdat-width: 5
+  tuongdat-height: 4
+  shinra-radius: 15
+  shinra-damage: 30.0
+  shinra-knockback: 2.5
+  meteor-damage: 50.0
+  meteor-radius: 8
+  chibaku-radius: 20
+  chibaku-damage: 15.0
+  amaterasu-tick-interval: 10    # tick giữa mỗi lần refresh lửa
+
+# --- Transform ---
+transform:
+  # Kurama (amplifier = level - 1)
+  kurama-strength: 4             # Strength V
+  kurama-speed: 4                # Speed V
+  kurama-resistance: 4           # Resistance V
+  kurama-jump: 2                 # Jump III
+  kurama-regen: 1                # Regeneration II
+  # Baryon
+  baryon-strength: 9             # Strength X
+  baryon-speed: 9                # Speed X
+  baryon-resistance: 9           # Resistance X
+  baryon-jump: 4                 # Jump V
+  baryon-chakra-drain: 250000000 # Trừ 250M chakra mục tiêu mỗi hit
+  baryon-wither-duration: 100    # 5 giây (100 tick)
+  baryon-wither-amplifier: 2     # Wither III
+  # Susanoo
+  susanoo-strength: 4            # Strength V
+  susanoo-damage-reduction: 0.9  # Giảm 90% sát thương
+  susanoo-aoe-radius: 10
+  susanoo-aoe-damage: 20.0
+  susanoo-knockback: 1.5
+
+# --- Hiệu ứng chung ---
+effects:
+  shake-radius: 20
+  shake-strength: 0.2
+  anti-spam-cooldown: 1000       # ms chống spam lệnh
